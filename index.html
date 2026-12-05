@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diana Dela Cruz | IT Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Sticky Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#top" class="logo">Diana<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Top Intro Banner -->
+    <section class="intro-banner container">
+      <div class="status-badge">
+        <span class="status-dot"></span>
+        Open to IT &amp; Software Development Internships
+      </div>
+      <h1>Diana Yvonne Margaret Dela Cruz</h1>
+      <p class="subtitle">BS Information Technology Student | Databases, Cloud, App Dev &amp; UI/UX</p>
+      <p class="bio">
+        I am an IT student at New Era University with a strong foundation in database management and cloud technologies. I thrive on exploring and understanding data, turning it into something meaningful—while also building skills in app development with Dart/Flutter and front-end UI/UX design.
+      </p>
+      <div class="cta-group">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="https://github.com/dym-delacruz" target="_blank" rel="noopener" class="btn btn-outline">GitHub Profile</a>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section container">
+      <h2 class="section-title">Education</h2>
+      <div class="card edu-card">
+        <div class="edu-header">
+          <div>
+            <h3>Bachelor of Science in Information Technology</h3>
+            <p class="institution">New Era University • Quezon City, Philippines</p>
+          </div>
+          <span class="badge-green">2024 – Present</span>
+        </div>
+        <p class="card-desc">
+          Building foundations in relational and NoSQL databases, ETL workflows, cloud concepts, mobile/app development, and interface design.
+        </p>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="section container">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3 class="card-heading">Programming &amp; App Dev</h3>
+          <div class="pill-group">
+            <span class="pill">Java</span>
+            <span class="pill">Python</span>
+            <span class="pill">Dart</span>
+            <span class="pill">Flutter</span>
+            <span class="pill">SQL</span>
+            <span class="pill">NoSQL</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-heading">Databases &amp; Cloud</h3>
+          <div class="pill-group">
+            <span class="pill">IBM DB2 Cloud</span>
+            <span class="pill">MongoDB</span>
+            <span class="pill">Oracle Cloud</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-heading">Data &amp; ETL</h3>
+          <div class="pill-group">
+            <span class="pill">Pentaho</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-heading">Design &amp; Dev Tools</h3>
+          <div class="pill-group">
+            <span class="pill">Figma</span>
+            <span class="pill">Lucidchart</span>
+            <span class="pill">Eclipse</span>
+            <span class="pill">PyCharm</span>
+            <span class="pill">Git &amp; GitHub</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section container">
+      <h2 class="section-title">Certifications</h2>
+      <div class="grid-3">
+
+        <div class="card cert-card">
+          <div class="cert-top">
+            <span class="tag-green">Cognitive Class</span>
+            <span class="cert-date">05-01-2026</span>
+          </div>
+          <h3>NoSQL and DBaaS 101</h3>
+          <p class="issuer">Issued by: Cognitive Class</p>
+          <p class="card-desc">Foundational concepts in non-relational databases and Database-as-a-Service environments.</p>
+          <!-- [EDIT HERE]: Paste your credential URL in href -->
+          <a href="https://courses.cognitiveclass.ai/certificates/2ae55670f0f74b3985546d758b84955a" target="_blank" rel="noopener" class="text-link">Credential Link →</a>
+        </div>
+
+        <div class="card cert-card">
+          <div class="cert-top">
+            <span class="tag-violet">Oracle University</span>
+            <span class="cert-date">12-16-2025</span>
+          </div>
+          <h3>Oracle Cloud Infrastructure 2025 AI Foundations Associate</h3>
+          <p class="issuer">Issued by: Oracle University</p>
+          <p class="card-desc">Core concepts in AI workloads, machine learning fundamentals, and OCI AI services.</p>
+          <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=C4BDC6060ED5918D51C4D8939B88D70F2A630C5FD5CB4640D786A91BCA40B894" target="_blank" rel="noopener" class="text-link">Credential Link →</a>
+        </div>
+
+        <div class="card cert-card">
+          <div class="cert-top">
+            <span class="tag-violet">Oracle University</span>
+            <span class="cert-date">12-13-2025</span>
+          </div>
+          <h3>Oracle Data Platform 2025 Foundations Associate</h3>
+          <p class="issuer">Issued by: Oracle University</p>
+          <p class="card-desc">Data management, analytics, and database platform fundamentals on Oracle.</p>
+          <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=E2DC8FCFB2C1C32F1FB08CB5A76668DAEFAF3448524394AA30F31ACE5BAAEAE9" target="_blank" rel="noopener" class="text-link">Credential Link →</a>
+        </div>
+
+        <div class="card cert-card">
+          <div class="cert-top">
+            <span class="tag-violet">Oracle University</span>
+            <span class="cert-date">12-07-2025</span>
+          </div>
+          <h3>Oracle Cloud Infrastructure 2025 Foundations Associate</h3>
+          <p class="issuer">Issued by: Oracle University</p>
+          <p class="card-desc">Cloud architecture, core OCI services, security, pricing, and governance basics.</p>
+          <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=570B31B8A88DC3C82CF192B3452DAAC2BD9C45FE897BA7EB82D53255A69D32EB" target="_blank" rel="noopener" class="text-link">Credential Link →</a>
+        </div>
+
+        <div class="card cert-card">
+          <div class="cert-top">
+            <span class="tag-green">Cognitive Class</span>
+            <span class="cert-date">11-26-2025</span>
+          </div>
+          <h3>SQL and Relational Databases 101</h3>
+          <p class="issuer">Issued by: Cognitive Class</p>
+          <p class="card-desc">Relational modeling, querying, and core SQL operations.</p>
+          <a href="https://courses.cognitiveclass.ai/certificates/9064045450c34b5fb03786735658f5e7" target="_blank" rel="noopener" class="text-link">Credential Link →</a>
+        </div>
+
+        <!-- ADD NEW CERT HERE -->
+
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="section container">
+      <h2 class="section-title">Projects</h2>
+      <div class="grid-3">
+
+        <!-- [EDIT HERE]: Update with your real project links/descriptions -->
+        <div class="card project-card">
+          <h3>Web Resume</h3>
+          <p class="card-desc">
+            HTML-based web resume/portfolio experiment hosted on GitHub.
+          </p>
+          <div class="pill-group small-pills">
+            <span class="pill">HTML</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/dym-delacruz/web-resume" target="_blank" rel="noopener" class="text-link">GitHub Repo →</a>
+          </div>
+        </div>
+
+        <div class="card project-card">
+          <h3>App Dev Build (Dart / Flutter)</h3>
+          <p class="card-desc">
+            Application development project built with Dart and Flutter.
+          </p>
+          <div class="pill-group small-pills">
+            <span class="pill">Dart</span>
+            <span class="pill">Flutter</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/dym-delacruz" target="_blank" rel="noopener" class="text-link">GitHub Repo →</a>
+          </div>
+        </div>
+
+        <div class="card project-card">
+          <h3>[Project Title Placeholder]</h3>
+          <p class="card-desc">
+            Add a short description of your database, ETL, Python/Java, or Figma project here.
+          </p>
+          <div class="pill-group small-pills">
+            <span class="pill">SQL / ETL</span>
+            <span class="pill">Figma</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/dym-delacruz" target="_blank" rel="noopener" class="text-link">GitHub Repo →</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact Footer -->
+  <footer id="contact" class="footer">
+    <div class="container footer-content">
+      <div>
+        <h3>You may reach me at:</h3>
+        <p class="card-desc">Open to learning opportunities and internship roles.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/dym-delacruz" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/diana-dela-cruz" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:dianadelacruz021605@gmail.com">Email</a>
+      </div>
+    </div>
+    <div class="container copyright">
+      <p>&copy; <span id="year"></span> Diana Yvonne Margaret Dela Cruz.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
